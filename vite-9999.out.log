@@ -1,0 +1,23 @@
+
+> sri-lanka-travel-explorer-ui@1.0.0 dev
+> vite --host 127.0.0.1 --port 9999
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m2187[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m9999[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m10:07:51 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:09:07 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:09:09 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:09:37 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:18:51 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msite-build/index.html[22m
+[2m10:34:26 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:35:14 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:35:31 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:37:47 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:38:29 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:38:29 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:38:44 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:59:42 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:59:45 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m

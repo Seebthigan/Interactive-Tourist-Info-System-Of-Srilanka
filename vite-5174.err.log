@@ -1,0 +1,40 @@
+[2m9:55:54 PM[22m [33m[1m[vite][22m[39m [33mwarning: [33mDuplicate key "Wildlife" in object literal[33m
+354|      Nature: "இயற்கை",
+355|      Religious: "மத இடம்",
+356|      Wildlife: "வனவிலங்கு",
+   |      ^
+357|      Waterfall: "அருவி",
+358|      Waterbody: "நீர்நிலை",
+[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mC:/Users/SEEBTHIGAN/OneDrive/Documents/Sri/src/App.jsx[39m
+[2m10:05:44 PM[22m [33m[1m[vite][22m[39m [33mwarning: [33mDuplicate key "SI" in object literal[33m
+314|      "Trip Tools": "ගමන් මෙවලම්"
+315|    },
+316|    SI: {
+   |    ^
+317|      "Explore places, maps, favourites and travel tools from this menu.": "මෙම මෙනුවෙන් ස්ථාන, සිතියම්, ප්‍රියතම සහ ගමන් මෙවලම් බලන්න.",
+318|      "Search places, hotels, experiences...": "ස්ථාන, හෝටල්, අත්දැකීම් සොයන්න...",
+[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mC:/Users/SEEBTHIGAN/OneDrive/Documents/Sri/src/App.jsx[39m
+[2m10:06:50 PM[22m [33m[1m[vite][22m[39m [33mwarning: [33mDuplicate key "SI" in object literal[33m
+314|      "Trip Tools": "ගමන් මෙවලම්"
+315|    },
+316|    SI: {
+   |    ^
+317|      "Explore places, maps, favourites and travel tools from this menu.": "මෙම මෙනුවෙන් ස්ථාන, සිතියම්, ප්‍රියතම සහ ගමන් මෙවලම් බලන්න.",
+318|      "Search places, hotels, experiences...": "ස්ථාන, හෝටල්, අත්දැකීම් සොයන්න...",
+[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mC:/Users/SEEBTHIGAN/OneDrive/Documents/Sri/src/App.jsx[39m
+[2m10:07:06 PM[22m [33m[1m[vite][22m[39m [33mwarning: [33mDuplicate key "SI" in object literal[33m
+314|      "Trip Tools": "ගමන් මෙවලම්"
+315|    },
+316|    SI: {
+   |    ^
+317|      "Explore places, maps, favourites and travel tools from this menu.": "මෙම මෙනුවෙන් ස්ථාන, සිතියම්, ප්‍රියතම සහ ගමන් මෙවලම් බලන්න.",
+318|      "Search places, hotels, experiences...": "ස්ථාන, හෝටල්, අත්දැකීම් සොයන්න...",
+[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mC:/Users/SEEBTHIGAN/OneDrive/Documents/Sri/src/App.jsx[39m

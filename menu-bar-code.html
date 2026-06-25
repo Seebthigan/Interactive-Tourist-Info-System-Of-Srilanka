@@ -1,0 +1,163 @@
+<!-- Sri Lankan Travel Explorer - Menu Bar Code -->
+<header class="site-header">
+  <a class="brand" href="/" data-link>
+    <span class="brand-mark">
+      <img src="/assets/sri-lankan-travel-explorer-logo-clear.png" alt="" />
+    </span>
+    <span>
+      <strong>Sri Lankan</strong>
+      <small>Travel Explorer</small>
+    </span>
+  </a>
+
+  <div class="nav-tools header-tools">
+    <select id="languageSelect" aria-label="Language">
+      <option value="en">English</option>
+      <option value="ta">Tamil</option>
+      <option value="si">Sinhala</option>
+    </select>
+    <button id="themeToggle" class="theme-button" type="button" aria-label="Toggle dark mode">Mode</button>
+  </div>
+
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+
+  <nav class="nav" id="mainNav">
+    <a href="/" data-link data-nav-key="home">Home</a>
+    <a href="/places/" data-link data-nav-key="places">Explore Places</a>
+    <a href="/hotels/" data-link data-nav-key="hotels">Hotels</a>
+    <a href="/trip-planner/" data-link data-nav-key="tripPlanner">Trip Planner</a>
+    <a href="/emergency/" data-link data-nav-key="emergency">Emergency</a>
+    <a href="/login/" data-link id="authNavLink">Login</a>
+  </nav>
+</header>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1600;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 84px;
+    padding: 12px clamp(16px, 4vw, 44px);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.97), rgba(235, 248, 255, 0.94));
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 14px 34px rgba(21, 67, 54, 0.1);
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-right: auto;
+    text-decoration: none;
+  }
+
+  .brand-mark {
+    display: grid;
+    width: 84px;
+    height: 58px;
+    place-items: center;
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  .brand-mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 3px;
+  }
+
+  .brand strong,
+  .brand small {
+    display: block;
+  }
+
+  .nav-tools {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .header-tools {
+    margin-left: auto;
+  }
+
+  .nav-tools select,
+  .theme-button,
+  .menu-toggle {
+    min-height: 52px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--panel);
+    color: var(--ink);
+    padding: 0 14px;
+    font-weight: 900;
+  }
+
+  .theme-button {
+    min-width: 76px;
+    background: linear-gradient(135deg, var(--blue), var(--green));
+    color: #fff;
+    border-color: transparent;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 92px;
+    cursor: pointer;
+  }
+
+  .nav {
+    position: fixed;
+    top: 96px;
+    right: 18px;
+    z-index: 1400;
+    width: min(360px, calc(100vw - 28px));
+    max-height: calc(100vh - 116px);
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 22px;
+    background: linear-gradient(165deg, rgba(8, 26, 30, 0.98), rgba(20, 59, 95, 0.96));
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.34);
+    overflow-y: auto;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav a {
+    min-height: 62px;
+    padding: 14px 18px;
+    border-radius: 16px;
+    color: #f8fffd;
+    text-decoration: none;
+    font-weight: 900;
+  }
+
+  .nav a:hover,
+  .nav a.active {
+    background: linear-gradient(135deg, var(--green), #1d9c57);
+    color: #fff;
+  }
+</style>
+
+<script>
+  const menuToggle = document.querySelector("#menuToggle");
+  const nav = document.querySelector("#mainNav");
+
+  menuToggle?.addEventListener("click", () => {
+    const isOpen = nav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+</script>

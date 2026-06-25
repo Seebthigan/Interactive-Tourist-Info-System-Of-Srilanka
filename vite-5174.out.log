@@ -1,0 +1,67 @@
+
+> sri-lanka-travel-explorer-ui@1.0.0 dev
+> vite --host 127.0.0.1 --port 5174
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m1414[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5174[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m9:30:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:30:59 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:31:15 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:31:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m9:32:06 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:32:21 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:36:20 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:36:46 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:37:09 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:37:30 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:38:15 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:38:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:38:58 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:39:43 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:39:57 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:40:31 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:41:11 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:41:26 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:45:12 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:45:59 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:46:10 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:52:13 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:52:28 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:52:48 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:53:15 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:53:39 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:54:02 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:54:22 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:55:08 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:55:26 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:55:54 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:56:31 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:57:05 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m9:57:47 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:57:51 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m9:58:05 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:00:48 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:01:06 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:01:53 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:02:08 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:05:43 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:06:49 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:07:05 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:07:51 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:08:27 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:09:07 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:09:09 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:09:33 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:18:51 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msite-build/index.html[22m
+[2m10:34:26 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:35:14 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:35:31 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:37:47 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:38:29 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:38:29 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:38:44 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.vite-build-check/index.html[22m
+[2m10:59:42 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m10:59:45 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
